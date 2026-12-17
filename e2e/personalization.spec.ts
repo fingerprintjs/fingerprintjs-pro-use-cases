@@ -14,6 +14,18 @@ test.beforeEach(async ({ page }) => {
 });
 
 test.describe('Personalization', () => {
+  test('shows an error instead of confirming a rejected cart addition', async ({ page }) => {
+    await page.route('**/personalization/api/cart/add-item', (route) =>
+      route.fulfill({ status: 403, json: { severity: 'error', message: 'Visitor ID not found.' } }),
+    );
+
+    await page.getByTestId(PERS_ID.coffeeProduct).first().getByTestId(PERS_ID.addToCart).click();
+
+    await expect(page.getByText('Could not add the product to your cart. Please try again.')).toBeVisible();
+    await expect(page.getByText('Product added to cart!', { exact: false })).toHaveCount(0);
+    await expect(page.getByTestId(CART_ID.cartItem)).toHaveCount(0);
+  });
+
   test('should add and remove items from cart', async ({ page }) => {
     const products = page.getByTestId(PERS_ID.coffeeProduct);
     const cartItems = page.getByTestId(CART_ID.cartItem);

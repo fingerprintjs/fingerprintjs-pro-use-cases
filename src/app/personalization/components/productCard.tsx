@@ -43,12 +43,18 @@ export const ProductCard: FunctionComponent<{ product: Product }> = ({ product }
 
   const cartItem: UserCartItem | undefined = cartQuery.data?.data?.find((item) => item.productId === product.id);
 
-  const addToCart = async () => {
-    await addCartItemMutation.mutateAsync({ productId: product.id });
-    if (!cartItem) {
-      showNotification('Product added to cart!');
-    }
-    setWasAdded(true);
+  const addToCart = () => {
+    addCartItemMutation.mutate(
+      { productId: product.id },
+      {
+        onSuccess: () => {
+          if (!cartItem) {
+            showNotification('Product added to cart!');
+          }
+          setWasAdded(true);
+        },
+      },
+    );
   };
 
   const removeFromCart = async () => {
