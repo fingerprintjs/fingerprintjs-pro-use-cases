@@ -207,8 +207,8 @@ importers:
         specifier: ^7.7.0
         version: 7.8.0
       '@fingerprint/react':
-        specifier: ^3.2.0
-        version: 3.2.0(react@19.3.0)
+        specifier: ^3.3.0
+        version: 3.3.0(react@19.3.0)
       '@fingerprintjs/fingerprintjs-pro-server-api':
         specifier: ^6.10.0
         version: 6.10.0
@@ -1061,15 +1061,15 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@fingerprint/agent@4.1.6':
-    resolution: {integrity: sha512-Ro7IYCaHhTv+TqnB6Hmv33kNQm1Q+Cs3xEqkxwsjfBkS8z2zb338fHWXK9Ef+qapl/qX2mCCIbjml+fIy9XCKg==}
+  '@fingerprint/agent@4.2.0':
+    resolution: {integrity: sha512-ZLB9Tj+SnBu+6uoO74BQop8FeGoj/vPzb3OFJkcKY4y9rKLMxR/2SvtgG6VwXfGHbzLvIUD2aPiJyYn0T5gE1Q==}
 
   '@fingerprint/node-sdk@7.8.0':
     resolution: {integrity: sha512-/tSYxIarWwzBgdrKgCSUU6PTxCeN2+OFLXHjvnm+7gBZxF/9KmXnVwOMLzsm08YeBVkpX18xXPrJ03nHMWooUw==}
     engines: {node: '>=18.17.0'}
 
-  '@fingerprint/react@3.2.0':
-    resolution: {integrity: sha512-7uzX+zWY5IsObTZlGGdXMNTr216QSIaHwZlHUvplIUYM5tr1plUX/djoFda8rTvRMpsa+hu4ZkG+ahhzvpHhEg==}
+  '@fingerprint/react@3.3.0':
+    resolution: {integrity: sha512-UuRecndGTwGqIr+jHAM76mCv0XtEobr5c3wNMxfvT2h/UHB8myDEYXzAR1keXELBfZWU3WwQai5zUSJqpKJwJw==}
     peerDependencies:
       react: '>=18 <20'
 
@@ -7472,13 +7472,13 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@fingerprint/agent@4.1.6': {}
+  '@fingerprint/agent@4.2.0': {}
 
   '@fingerprint/node-sdk@7.8.0': {}
 
-  '@fingerprint/react@3.2.0(react@19.3.0)':
+  '@fingerprint/react@3.3.0(react@19.3.0)':
     dependencies:
-      '@fingerprint/agent': 4.1.6
+      '@fingerprint/agent': 4.2.0
       react: 19.3.0
 
   '@fingerprintjs/eslint-config-dx-team@0.1.0(prettier@3.2.4)(supports-color@7.2.0)(typescript@5.5.3)':
