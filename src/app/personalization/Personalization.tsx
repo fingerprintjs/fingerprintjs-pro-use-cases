@@ -93,7 +93,7 @@ export function Personalization({ embed }: { embed?: boolean }) {
       price: item.product.price,
       image: item.product.image,
       count: item.count,
-      increaseCount: () => addCartItemMutation.mutateAsync({ productId: item.productId }),
+      increaseCount: () => addCartItemMutation.mutate({ productId: item.productId }),
       decreaseCount: () => removeCartItemMutation.mutateAsync({ itemId: item.id }),
     };
   });
